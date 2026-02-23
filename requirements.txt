@@ -1,0 +1,7 @@
+pyTelegramBotAPI
+requests
+ping3
+dnspython
+python-whois
+pyTelegramBotAPI
+requests
